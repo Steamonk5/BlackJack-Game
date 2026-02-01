@@ -1,0 +1,57 @@
+body {
+    background-image: url("background.webp");
+    background-size: cover;
+    text-align: center;
+    font-family: "SN Pro", sans-serif;
+    font-size: 2.5vw;
+    color: white;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 5vw;
+    color: yellow;
+}
+
+#message-el {
+    font-style: italic;
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5vw;
+}
+
+#start-button, #draw-button {
+    background: black;
+    color: white;
+    border-radius: 0.5vw;
+    padding: 1.5vw 10vw;
+    border: none;
+    width: 25vw;
+    white-space: nowrap;
+    font-size: 1vw;
+    cursor: pointer;
+    transition: background-color 200ms ease, transform 200ms ease;
+}
+
+#start-button:hover, #draw-button:hover {
+    background-color: rgb(44, 80, 36);
+    transform: scale(1.05);
+    border: solid rgb(74, 255, 24);
+}
+
+#start-button:active, #draw-button:active {
+    transform: scale(0.95);
+}
+
+#start-button:focus, #draw-button:focus {
+    outline: none;
+}
+
+#start-button:focus-visible, #draw-button:focus-visible {
+    outline: 2px solid rgb(60, 255, 0);
+    outline-offset: 8px;
+}
